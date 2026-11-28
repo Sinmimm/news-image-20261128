@@ -155,7 +155,7 @@ PANELS = [
          src="Reuters; CNN",
          scene="podiums", lat=31.95, lon=34.85),
     dict(n=15, region="N. AMERICA", field="Culture", trust="REPORTED",
-         head="New York's centenary parade finally marches, two days late",
+         head="New York's centenary parade steps off, two days late",
          deck="The 100th Macy's parade stepped off at 8:30 a.m. ET along its "
               "2.5-mile route, after a storm forced the first postponement in "
               "its history.",

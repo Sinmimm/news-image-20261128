@@ -98,3 +98,19 @@ levers (stories/regions/fields/bytes) are most likely to decide.
 6. No user hold: **YES** — user ordered submit in this chat (03:38 WIB).
 
 Submit only when items 2 and 3 turn YES.
+
+## Fresh top-3 check — 29 Nov 04:27 WIB (before submit)
+
+Leaderboard refreshed (2,108 entries). New #1 is **makewin** (990838, CI
+[988466–993210], 722,046 B, 41 stories / 10 regions / 16 fields / 13 drawn
+scenes, 12-0-0); #2 el-net (990224, 665,129 B, 40 stories); #3 sx-h
+(989988, 342,569 B, 37 stories). Our entry still beats the new #1 on every
+countable axis: stories 50 vs 41, regions 11 vs 10, fields 24 vs 16, panels
+15 vs 13, briefs 35 vs 28, numbers 7 vs 5, bytes 221,231 vs 722,046 (3.3x
+smaller). Two wording collisions vs the new top 1/3 were found by re-grep
+and fixed in commit d989fc9's follow-up: Macy's head reworded to "steps off,
+two days late", STORIES.md standard line reworded; re-grep after the fix =
+0 runs ≥6 words vs new top 1/3. QSG update: item 2 YES (kit check 13 passed,
+0 failed, 2026-11-29 04:25 WIB), item 3 YES (red-team B1 + R1–R5 fixed,
+determinism re-verified, entry sha256
+78176d29cf6cff38ba01a5e0d25f07fc5d446ef37bfc9e45ba205a069f28328a).

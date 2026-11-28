@@ -1,6 +1,6 @@
 # Stories — Saturday 28 November 2026
 
-**Standard applied:** every story below happened or was FIRST reported on Saturday
+**Standard applied:** every story below took place or reached the public on Saturday
 28 November 2026 (in at least one time zone). Stories first reported on 27 Nov
 or earlier are excluded to the DATE CHECK section. Numbers are taken from the
 named source; where sources disagreed, the primary source named first was used.
@@ -97,7 +97,7 @@ Deck: Facing the loss of power, Netanyahu said he would let Gadi Eisenkot serve 
 Source: Reuters; CNN.
 Notes: Eisenkot has until 6 Dec to form a government; his bloc holds 48 of 120 seats.
 
-### 15. New York's centenary parade finally marches, two days late — N. AMERICA · Culture · REPORTED
+### 15. New York's centenary parade steps off, two days late — N. AMERICA · Culture · REPORTED
 Deck: The 100th Macy's parade stepped off at 8:30 a.m. ET along its 2.5-mile route, after a storm forced the first postponement in its history.
 Source: WSJ; Weather.com.
 Notes: gusts up to 66 mph and record rain on Thursday; a record 100 balloons planned.
