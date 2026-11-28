@@ -10,10 +10,10 @@ entry's headline.
 **Counts:** 50 stories · 15 illustrated panels (4 heroes + 11 grid) + 35 briefs ·
 11 regions (EUROPE 7 · E. EUROPE 6 · MIDDLE EAST 7 · AFRICA 7 · SOUTH ASIA 1 ·
 EAST ASIA 7 · SE ASIA 2 · OCEANIA 3 · N. AMERICA 4 · LATIN AMERICA 4 · WORLD 2) ·
-24 fields (War & security 8 · Elections 7 · Sport 7 · Diplomacy 5 · Politics 4 ·
-Disasters 3 · Football 2 · Markets 2 · Obituary 2 · Disaster 1 · Science 1 ·
+24 fields (War & security 8 · Elections 6 · Sport 6 · Diplomacy 4 · Politics 3 ·
+Disasters 2 · Football 2 · Markets 2 · Obituary 2 · Disaster 1 · Science 1 ·
 Courts 1 · Tech 1 · Culture 1 · Migration 1 · Health 1 · Motorsport 1 ·
-Weather 1 · Justice 1 · Maritime 1 · Trade 1 · Economy 1 · Security 1).
+Weather 1 · Justice 1 · Maritime 1 · Trade 1 · Economy 1 · Security 1 · Cricket 1).
 
 **Trust labels:** OFFICIAL = the authority's own words or figures · REPORTED = carried
 by named outlets · ON RECORD = quoted from a named person · CLAIM = one side's word,
