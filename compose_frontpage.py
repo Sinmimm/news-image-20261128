@@ -67,7 +67,7 @@ PANELS = [
     dict(n=1, region="E. EUROPE", field="War & security", trust="CLAIM",
          head="A night of drones: Moscow puts its tally at 1,246",
          deck="Russia said its defences brought down 1,246 Ukrainian drones "
-              "overnight; Ukraine said it stopped 141 of 162 drones Russia sent.",
+              "overnight; Ukraine said 141 of the 162 drones Russia sent were downed or jammed.",
          why="The biggest claimed drone tally of the war, on both sides at once.",
          src="Russian Defence Ministry via Reuters; Ukrainian Air Force via AP",
          scene="drones", lat=50.45, lon=30.52),
@@ -100,7 +100,7 @@ PANELS = [
          scene="wedding", lat=19.62, lon=97.08),
     dict(n=6, region="MIDDLE EAST", field="War & security", trust="OFFICIAL",
          head="Riyadh's defences stop two Houthi missiles in a day",
-         deck="Saudi air defences intercepted a cruise missile aimed at Riyadh "
+         deck="Saudi air defences intercepted a cruise missile headed for Riyadh "
               "and a ballistic missile aimed at Al-Shuqaiq; no civilian injuries.",
          src="Saudi Press Agency, coalition spokesman",
          scene="intercept", lat=24.63, lon=46.72),
@@ -171,7 +171,7 @@ BRIEFS = [
     (20, "Taiwan voters back a return to nuclear power", "CEC"),
     (21, "Two migrants found dead as Greece pulls about 1,000 off Crete", "Reuters"),
     (22, "Independence Day protest in Tirana turns violent; 30 hurt", "Reuters"),
-    (23, "Spain falls silent before a snap election that could end Sanchez", "AFP"),
+    (23, "Spain falls silent before a snap election that could end Sánchez", "AFP"),
     (24, "Thousands march in Tbilisi on two years of pro-EU protests", "OC Media"),
     (25, "Bitcoin slips back below $60,000 as the sell-off drags on", "KuCoin"),
     (26, "Ether sinks toward $1,660 as exchange reserves swell", "FXStreet"),
@@ -180,22 +180,22 @@ BRIEFS = [
     (29, "Shin Jia overturns the home favourite to take women's NHK gold", "AJU Press"),
     (30, "German pair and American dancers complete the NHK podium", "Reuters"),
     (31, "Alcaraz seals Spain's return to the Davis Cup final", "AP"),
-    (32, "All Blacks answer last week's hammering by downing England", "Sky Sports"),
-    (33, "Wales run in six tries to sweep Japan aside", "Reuters"),
-    (34, "Hundreds of thousands still without power as storm clean-up begins", "PowerOutage.us"),
-    (35, "El Nino rains burst rivers across Peru and Ecuador", "Daily Fox News"),
+    (32, "All Blacks answer last week's hammering by downing England 26–8", "Sky Sports"),
+    (33, "Wales run in six tries to sweep Japan aside 40–10", "Reuters"),
+    (34, "184,000 still without power as storm clean-up begins", "PowerOutage.us"),
+    (35, "El Niño rains burst rivers across Peru and Ecuador", "Daily Fox News"),
     (36, "Sudanese army says it has retaken Samsour in Blue Nile", "Middle East Monitor"),
     (37, "Colombian police raid a Pasto workshop printing drone parts", "El Pais"),
     (38, "South Africa buries former deputy president Mlambo-Ngcuka", "The Presidency"),
     (39, "Nigeria runs a nationwide mock voter accreditation test", "INEC"),
-    (40, "Lagos West senator Idiat Adebule dies at 56", "BusinessDay"),
+    (40, "Lagos West senator Idiat Adebule dies, aged 56", "BusinessDay"),
     (41, "Armed men board a ship in the Gulf of Aden, then leave", "UKMTO"),
     (42, "Tehran warns Baghdad not to become a tool of US policy", "Reuters"),
     (43, "Eight countries press the Palestinian Authority to vote by early 2027", "Reuters"),
     (44, "Board of Peace warns Netanyahu it could hand back its Gaza mandate", "The Insight"),
     (45, "Seoul's spy agency watches for signs of a Kim trip to China", "JoongAng Daily"),
     (46, "Ethiopian forces escort about 300 Kenyan trucks home", "Borkena"),
-    (47, "Brazil extends its diesel subsidy for another month", "Devdiscourse"),
+    (47, "Brazil extends its R$2.12 diesel subsidy for another month", "Devdiscourse"),
     (48, "Rangers snatch a late 2-1 win over Falkirk to go top", "Sky Sports"),
     (49, "Australia drop veteran spinner Nathan Lyon for the NZ Tests", "AP"),
     (50, "Russian drone hits a bus in Bryansk region, wounding nine", "Reuters"),
@@ -214,7 +214,7 @@ BRIEF_FIELDS = [
 
 UTC_EVENTS = [
     ("05:00", "Flores 7.7 quake (local)"),
-    ("~10:00", "Kunar school blast"),
+    ("~10:00", "Kunar school blast (local)"),
     ("13:30 UTC", "Macy's parade steps off"),
     ("15:00 UTC", "Algeria turnout 21.9%"),
     ("17:30 UTC", "LA 5.0 quake"),
@@ -224,7 +224,7 @@ UTC_EVENTS = [
 NUMBERS = [
     ("1,246", "drones claimed downed"),
     ("10 of 22", "DPP posts in Taiwan"),
-    ("50 of 88", "Victoria seats, Coalition"),
+    ("50 of 88", "Victoria seats, Coalition (proj.)"),
     ("10", "dead in Kunar blast"),
     ("7.7", "Flores quake magnitude"),
     ("305.31", "Malinin's winning points"),
@@ -966,7 +966,7 @@ def finish(img, d, y, regions, fields):
     d.text((MARGIN, y), sources, font=f(SANS, 8), fill=GREY)
     y += 10
     d.text((MARGIN, y),
-           "All 50 stories date to Sat 28 Nov 2026, UTC.  All scenes drawn, no photos.",
+           "Every story here is from Sat 28 Nov 2026.  All scenes drawn, no photos.",
            font=f(SANS_I, 8), fill=GREY)
     y += 10
     return y

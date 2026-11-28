@@ -22,7 +22,7 @@ not verified.
 ## Heroes (1–4)
 
 ### 1. A night of drones: Moscow puts its tally at 1,246 — E. EUROPE · War & security · CLAIM
-Deck: Russia said its defences brought down 1,246 Ukrainian drones overnight; Ukraine said it stopped 141 of 162 drones Russia sent.
+Deck: Russia said its defences brought down 1,246 Ukrainian drones overnight; Ukraine said 141 of the 162 drones Russia sent were downed or jammed.
 Why it matters: the biggest claimed drone tally of the war, on both sides at once.
 Source: Russian Defence Ministry via Reuters; Ukrainian Air Force via AP.
 Notes: 1,246 is Moscow's claim, unverified; 123 of them were said to be near Moscow.
@@ -53,7 +53,7 @@ Source: AFP, citing witnesses and the Nway Oo Yaung Chi Foundation.
 Notes: a witness counted 17 bodies at the scene; the rescue group confirmed 21.
 
 ### 6. Riyadh's defences stop two Houthi missiles in a day — MIDDLE EAST · War & security · OFFICIAL
-Deck: Saudi air defences intercepted a cruise missile aimed at Riyadh and a ballistic missile aimed at Al-Shuqaiq; no civilian injuries.
+Deck: Saudi air defences intercepted a cruise missile headed for Riyadh and a ballistic missile aimed at Al-Shuqaiq; no civilian injuries.
 Source: Saudi Press Agency, coalition spokesman.
 Notes: Houthi media said a Saudi strike on Sanaa wounded 13.
 
@@ -120,22 +120,22 @@ Notes: gusts up to 66 mph and record rain on Thursday; a record 100 balloons pla
 29. **Shin Jia overturns the home favourite to take women's NHK gold** — EAST ASIA · Sport · REPORTED — AJU Press; 220.84 total, ahead of Mone Chiba (214.57).
 30. **German pair and American dancers complete the NHK podium** — EAST ASIA · Sport · REPORTED — Reuters; Hase/Volodin pairs, Zingas/Kolesnik ice dance.
 31. **Alcaraz seals Spain's return to the Davis Cup final** — EUROPE · Sport · REPORTED — AP; Spain beat Britain 2–0 in Bologna; final vs Italy Sun 29 Nov.
-32. **All Blacks answer last week's hammering by downing England** — OCEANIA · Sport · REPORTED — Sky Sports; New Zealand 26–8 at Twickenham, third-place play-off.
-33. **Wales run in six tries to sweep Japan aside** — EUROPE · Sport · REPORTED — Reuters; Wales 40–10, ninth-place play-off at Twickenham.
-34. **Hundreds of thousands still without power as storm clean-up begins** — N. AMERICA · Weather · REPORTED — PowerOutage.us via Reuters; about 184,000 still out on Saturday.
+32. **All Blacks answer last week's hammering by downing England 26–8** — OCEANIA · Sport · REPORTED — Sky Sports; New Zealand 26–8 at Twickenham, third-place play-off.
+33. **Wales run in six tries to sweep Japan aside 40–10** — EUROPE · Sport · REPORTED — Reuters; Wales 40–10, ninth-place play-off at Twickenham.
+34. **184,000 still without power as storm clean-up begins** — N. AMERICA · Weather · REPORTED — PowerOutage.us via Reuters; about 184,000 still out on Saturday.
 35. **El Niño rains burst rivers across Peru and Ecuador** — LATIN AMERICA · Disasters · REPORTED — Daily Fox News; about 2,000 families hit in Piura; rain toll 34 dead (cumulative since late August).
 36. **Sudanese army says it has retaken Samsour in Blue Nile** — AFRICA · War & security · CLAIM — Middle East Monitor; no independent confirmation.
 37. **Colombian police raid a Pasto workshop printing drone parts** — LATIN AMERICA · Justice · REPORTED — El País Cali; five detained, 3D printers seized.
 38. **South Africa buries former deputy president Mlambo-Ngcuka** — AFRICA · Obituary · OFFICIAL — The Presidency; state funeral in eXesi, Eastern Cape; she died aged 71 on 20 Nov.
 39. **Nigeria runs a nationwide mock voter accreditation test** — AFRICA · Elections · OFFICIAL — INEC; BVAS machines at two polling units in each of 8,838 registration areas.
-40. **Lagos West senator Idiat Adebule dies at 56** — AFRICA · Obituary · REPORTED — BusinessDay; died Saturday afternoon in Ikeja after a brief illness.
+40. **Lagos West senator Idiat Adebule dies, aged 56** — AFRICA · Obituary · REPORTED — BusinessDay; died Saturday afternoon in Ikeja after a brief illness.
 41. **Armed men board a ship in the Gulf of Aden, then leave** — MIDDLE EAST · Maritime · REPORTED — UKMTO via Informed Clearly; six boarded MV Marsa Virgo, all 19 crew safe.
 42. **Tehran warns Baghdad not to become a tool of US policy** — MIDDLE EAST · Diplomacy · REPORTED — Reuters; adviser Mokhber on border crossings.
 43. **Eight countries press the Palestinian Authority to vote by early 2027** — MIDDLE EAST · Diplomacy · REPORTED — Reuters; joint statement on the day legislative elections had been scheduled.
 44. **Board of Peace warns Netanyahu it could hand back its Gaza mandate** — MIDDLE EAST · Diplomacy · REPORTED — The Insight International, citing The Times of Israel; cabinet meets Sunday.
 45. **Seoul's spy agency watches for signs of a Kim trip to China** — EAST ASIA · Security · REPORTED — Korea JoongAng Daily; neither Beijing nor Pyongyang confirmed anything.
 46. **Ethiopian forces escort about 300 Kenyan trucks home** — AFRICA · Trade · REPORTED — Ethiopia7, citing Borkena; convoy crossed at Moyale after a reported ceasefire.
-47. **Brazil extends its diesel subsidy for another month** — LATIN AMERICA · Economy · REPORTED — Devdiscourse (Reuters); R$2.12 per litre, cost roughly R$8–10.5bn.
+47. **Brazil extends its R$2.12 diesel subsidy for another month** — LATIN AMERICA · Economy · REPORTED — Devdiscourse (Reuters); R$2.12 per litre, cost roughly R$8–10.5bn.
 48. **Rangers snatch a late 2–1 win over Falkirk to go top** — EUROPE · Football · REPORTED — Sky Sports; retaken penalty in the 99th minute; tenth straight league win.
 49. **Australia drop veteran spinner Nathan Lyon for the NZ Tests** — OCEANIA · Cricket · REPORTED — AP via CricToday; ends a 13-year run as first-choice spinner.
 50. **Russian drone hits a bus in Bryansk region, wounding nine** — E. EUROPE · War & security · REPORTED — Bryansk governor via Reuters; in Klimovo, during the overnight drone wave.
